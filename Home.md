@@ -1,3 +1,6 @@
-#Welcome to the BuildSystem wiki!
+# Welcome to the BuildSystem wiki!
 
-##Index
+## Index
+| **Topic**        |**Description**          | 
+|---------------------|-------------------------|
+| [Permissions and Commands](https://github.com/GGIvcx/BuildSystem/wiki/Permissions-and-Commands)      | List off all commands and permissions          |
