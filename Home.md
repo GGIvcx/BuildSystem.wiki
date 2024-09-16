@@ -1,1 +1,3 @@
-Welcome to the BuildSystem wiki!
+#Welcome to the BuildSystem wiki!
+
+##Index
